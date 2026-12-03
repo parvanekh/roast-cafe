@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>کافه رُست | قهوه تخصصی و فضای مینیمال</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+      background-color: #FAF8F5;
+      color: #1C1917;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-stone-800 selection:text-stone-100">
+
+  <!-- نوار ناوبری مینیمال -->
+  <header class="sticky top-0 z-40 bg-[#FAF8F5]/90 backdrop-blur-md border-b border-stone-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+      <!-- برند -->
+      <a href="#" class="flex items-center gap-3 group">
+        <span class="w-9 h-9 rounded-full bg-stone-900 text-[#FAF8F5] flex items-center justify-center text-sm font-black tracking-tighter group-hover:bg-amber-900 transition">
+          R
+        </span>
+        <div>
+          <span class="text-lg font-black tracking-tight text-stone-900 block leading-none">کافه رُست</span>
+          <span class="text-[10px] tracking-widest uppercase text-stone-400">ROAST SPECIALTY COFFEE</span>
+        </div>
+      </a>
+
+      <!-- منوی دسکتاپ -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-600">
+        <a href="#story" class="hover:text-stone-950 transition">داستان ما</a>
+        <a href="#menu" class="hover:text-stone-950 transition">منوی کافه</a>
+        <a href="#space" class="hover:text-stone-950 transition">فضای کار و گفتگو</a>
+        <a href="#visit" class="hover:text-stone-950 transition">آدرس و ساعت کاری</a>
+      </nav>
+
+      <!-- دکمه رزرو میز -->
+      <div class="flex items-center gap-3">
+        <a
+          href="reserve.html"
+          class="bg-stone-900 hover:bg-stone-800 text-[#FAF8F5] text-xs sm:text-sm font-bold px-5 py-2.5 rounded-full transition"
+        >
+          رزرو میز
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- بخش آغازین (Hero Section) -->
+  <section class="pt-14 pb-20 md:pt-24 md:pb-28">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      
+      <!-- متن اصلی -->
+      <div class="lg:col-span-7 text-right">
+        <p class="text-xs font-bold tracking-wider uppercase text-amber-800 mb-4">
+          برشته‌کاری تازه • دانه‌های تک‌خاستگاه
+        </p>
+
+        <h1 class="text-4xl sm:text-6xl font-black text-stone-900 leading-[1.2] mb-6">
+          یک فنجان آرامش، <br />
+          <span class="text-stone-500 font-light">در شلوغی روزمره شهر.</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-stone-600 leading-relaxed mb-9 max-w-xl font-normal">
+          در کافه رُست، دانه‌های قهوه هر هفته در کارگاه خودمان برشته می‌شوند تا عطر واقعی، طعم متعادل و فضایی آرام برای کار، مطالعه یا گفتگویی بی‌شتاب برایت بسازند.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+          <a
+            href="reserve.html"
+            class="inline-flex items-center justify-center gap-2 bg-stone-900 hover:bg-stone-800 text-[#FAF8F5] font-bold px-8 py-4 rounded-full transition text-sm sm:text-base"
+          >
+            <span>رزرو آنلاین میز</span>
+            <span>←</span>
+          </a>
+
+          <a
+            href="#menu"
+            class="inline-flex items-center justify-center bg-transparent hover:bg-stone-200/50 text-stone-800 font-bold px-8 py-4 rounded-full border border-stone-300 transition text-sm sm:text-base"
+          >
+            مشاهده منوی امروز
+          </a>
+        </div>
+
+        <!-- شاخص‌های کوتاه -->
+        <div class="grid grid-cols-3 gap-6 max-w-md mt-12 pt-8 border-t border-stone-200/80">
+          <div>
+            <p class="text-xl sm:text-2xl font-black text-stone-900">۱۰۰٪</p>
+            <p class="text-xs text-stone-500 mt-1">عربیکا تک‌خاستگاه</p>
+          </div>
+          <div>
+            <p class="text-xl sm:text-2xl font-black text-stone-900">هفتگی</p>
+            <p class="text-xs text-stone-500 mt-1">رُست تازه در کارگاه</p>
+          </div>
+          <div>
+            <p class="text-xl sm:text-2xl font-black text-stone-900">۸ تا ۲۳</p>
+            <p class="text-xs text-stone-500 mt-1">همه‌روزه باز هستیم</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- کارت بصری مینیمال -->
+      <div class="lg:col-span-5">
+        <div class="bg-[#F2EDE4] rounded-[2rem] p-7 sm:p-9 border border-stone-200/80 relative">
+          <div class="aspect-[4/5] rounded-2xl bg-gradient-to-b from-stone-800 via-stone-900 to-stone-950 text-[#FAF8F5] p-7 flex flex-col justify-between overflow-hidden relative">
+            <div class="flex justify-between items-start">
+              <span class="text-xs tracking-widest uppercase text-stone-400">SIGNATURE BREW</span>
+              <span class="px-3 py-1 rounded-full bg-white/10 text-amber-200 text-xs font-semibold">پیشنهاد باریستا</span>
+            </div>
+
+            <!-- المان گرافیکی مینیمال فنجان -->
+            <div class="my-auto flex flex-col items-center text-center">
+              <div class="w-28 h-28 rounded-full border border-amber-200/30 flex items-center justify-center mb-5">
+                <div class="w-20 h-20 rounded-full bg-amber-900/40 border border-amber-200/40 flex items-center justify-center text-3xl">
+                  ☕
+                </div>
+              </div>
+              <h2 class="text-xl font-extrabold tracking-tight mb-1">اتیوپی یرگاچف (V60)</h2>
+              <p class="text-xs text-stone-400 max-w-xs leading-relaxed">
+                نت‌های طعمی یاس، مرکبات و شکلات تلخ با اسیدیته متعادل و شفاف
+              </p>
+            </div>
+
+            <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs">
+              <span class="text-stone-400">دم‌آوری دستی • ۳۰۰ میلی‌لیتر</span>
+              <span class="font-bold text-amber-200 text-sm">۱۴۵,۰۰۰ تومان</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- داستان ما -->
+  <section id="story" class="py-20 bg-white border-y border-stone-200/60">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+        <div class="md:col-span-5">
+          <span class="text-xs font-bold text-amber-800 uppercase tracking-wider">فلسفه کافه رُست</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-stone-900 mt-2 leading-snug">
+            سادگی در فضا، <br />دقت در عصاره‌گیری.
+          </h2>
+        </div>
+        <div class="md:col-span-7 text-stone-600 text-sm sm:text-base leading-relaxed space-y-4">
+          <p>
+            ما باور داریم یک کافه خوب نیازی به شلوغی و زرق‌وبرق ندارد. تمرکز ما روی سه چیز است: دانه قهوه باکیفیت، آب تصفیه‌شده با استاندارد عصاره‌گیری و محیطی آرام با نور طبیعی.
+          </p>
+          <p>
+            چه برای یک جلسه کاری دو نفره بیایید، چه برای خواندن کتاب یا نوشیدن یک اسپرسوی سریع صبحگاهی، میز شما در کافه رُست آماده است.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- منوی تعاملی کافه -->
+  <section id="menu" class="py-20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-bold text-amber-800 uppercase tracking-wider">انتخاب روزانه</span>
+          <h2 class="text-3xl font-black text-stone-900 mt-1">منوی کافه رُست</h2>
+        </div>
+
+        <!-- دکمه‌های فیلتر دسته‌بندی -->
+        <div class="flex flex-wrap gap-2" id="menuFilters">
+          <button type="button" onclick="filterMenu('همه', this)" class="filter-btn active px-4 py-2 rounded-full text-xs font-bold bg-stone-900 text-[#FAF8F5] transition cursor-pointer">
+            همه آیتم‌ها
+          </button>
+          <button type="button" onclick="filterMenu('اسپرسو بار', this)" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-stone-600 border border-stone-200 hover:border-stone-400 transition cursor-pointer">
+            اسپرسو بار
+          </button>
+          <button type="button" onclick="filterMenu('دمی', this)" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-stone-600 border border-stone-200 hover:border-stone-400 transition cursor-pointer">
+            قهوه‌های دمی
+          </button>
+          <button type="button" onclick="filterMenu('سرد', this)" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-stone-600 border border-stone-200 hover:border-stone-400 transition cursor-pointer">
+            نوشیدنی سرد
+          </button>
+          <button type="button" onclick="filterMenu('کیک و شیرینی', this)" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-stone-600 border border-stone-200 hover:border-stone-400 transition cursor-pointer">
+            کیک و شیرینی
+          </button>
+        </div>
+      </div>
+
+      <!-- لیست آیتم‌های منو -->
+      <div id="menuGrid" class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-6">
+        <!-- توسط جاوااسکریپت رندر می‌شود -->
+      </div>
+
+      <div class="mt-12 text-center">
+        <a
+          href="reserve.html"
+          class="inline-flex items-center gap-2 text-sm font-bold text-stone-900 border-b-2 border-stone-900 pb-1 hover:text-amber-800 hover:border-amber-800 transition"
+        >
+          <span>رزرو میز و ثبت پیش‌سفارش از منو</span>
+          <span>←</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- فضای کافه و امکانات -->
+  <section id="space" class="py-20 bg-[#F2EDE4] border-y border-stone-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-xl mx-auto mb-14">
+        <h2 class="text-2xl sm:text-3xl font-black text-stone-900 mb-3">فضایی برای تمرکز و آرامش</h2>
+        <p class="text-sm text-stone-600">جزئیاتی که حضور در کافه رُست را دلپذیرتر می‌کند</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-[#FAF8F5] p-7 rounded-3xl border border-stone-200/80">
+          <span class="text-2xl block mb-4">🔌</span>
+          <h3 class="text-lg font-extrabold text-stone-900 mb-2">میزهای مناسب کار</h3>
+          <p class="text-sm text-stone-600 leading-relaxed">پریز برق اختصاصی کنار میزهای بزرگ و اینترنت پرسرعت پایدار برای فریلنسرها و دانشجویان.</p>
+        </div>
+
+        <div class="bg-[#FAF8F5] p-7 rounded-3xl border border-stone-200/80">
+          <span class="text-2xl block mb-4">🌿</span>
+          <h3 class="text-lg font-extrabold text-stone-900 mb-2">تراس سبز و نورگیر</h3>
+          <p class="text-sm text-stone-600 leading-relaxed">فضای باز دنج با گیاهان طبیعی برای عصرهای آرام و گفتگوهای دوستانه.</p>
+        </div>
+
+        <div class="bg-[#FAF8F5] p-7 rounded-3xl border border-stone-200/80">
+          <span class="text-2xl block mb-4">🥐</span>
+          <h3 class="text-lg font-extrabold text-stone-900 mb-2">پخت روزانه شیرینی</h3>
+          <p class="text-sm text-stone-600 leading-relaxed">کروسان کره‌ای، کیک هویج و کوکی‌های تازه هر روز صبح همراه با اولین رُست قهوه آماده می‌شوند.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- اطلاعات بازدید و رزرو -->
+  <section id="visit" class="py-20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="bg-stone-900 text-[#FAF8F5] rounded-[2rem] p-8 sm:p-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+        <div class="md:col-span-7 space-y-4">
+          <span class="text-xs font-bold text-amber-300 uppercase tracking-wider">منتظر دیدارتان هستیم</span>
+          <h2 class="text-2xl sm:text-3xl font-black">همین حالا میز خودت را رزرو کن</h2>
+          <p class="text-sm text-stone-300 leading-relaxed">
+            برای جلوگیری از معطلی در ساعت‌های شلوغ عصر، می‌توانی از قبل میز دلخواهت را رزرو کنی و حتی نوشیدنی‌ات را پیش‌سفارش بدهی.
+          </p>
+          <div class="pt-2 space-y-1.5 text-xs sm:text-sm text-stone-300">
+            <p><strong class="text-white">آدرس:</strong> تهران، خیابان کریم‌خان زند، نبش کوچه چهارم، پلاک ۱۸</p>
+            <p><strong class="text-white">ساعت کاری:</strong> همه‌روزه از ۸:۰۰ صبح تا ۲۳:۰۰ شب</p>
+          </div>
+        </div>
+
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <a
+            href="reserve.html"
+            class="w-full text-center bg-[#FAF8F5] hover:bg-amber-100 text-stone-900 font-extrabold py-4 px-6 rounded-2xl transition"
+          >
+            ورود به صفحه رزرو میز
+          </a>
+          <button
+            type="button"
+            onclick="openBeansModal()"
+            class="w-full text-center bg-white/10 hover:bg-white/15 text-white font-semibold py-3.5 px-6 rounded-2xl border border-white/15 transition text-sm cursor-pointer"
+          >
+            راهنمای انتخاب دانه قهوه
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- فوتر مینیمال -->
+  <footer class="border-t border-stone-200/80 py-8 text-xs text-stone-500">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="font-bold text-stone-800">کافه رُست — Roast Specialty Coffee</p>
+      <div class="flex items-center gap-6">
+        <a href="#menu" class="hover:text-stone-900 transition">منو</a>
+        <a href="#story" class="hover:text-stone-900 transition">داستان ما</a>
+        <a href="reserve.html" class="text-stone-900 font-bold hover:text-amber-800 transition">رزرو آنلاین میز</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- مودال راهنمای انتخاب قهوه -->
+  <div
+    id="beansModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-stone-950/60 backdrop-blur-xs p-4"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div class="bg-[#FAF8F5] text-stone-900 w-full max-w-md rounded-3xl p-6 shadow-2xl border border-stone-200 text-right">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="text-lg font-black">کدام قهوه مناسب سلیقه شماست؟</h3>
+        <button type="button" onclick="closeBeansModal()" class="w-8 h-8 rounded-full bg-stone-200/70 hover:bg-stone-300 flex items-center justify-center text-sm cursor-pointer">✕</button>
+      </div>
+
+      <div class="space-y-3 text-xs sm:text-sm text-stone-700 mb-6">
+        <div class="p-3.5 rounded-2xl bg-white border border-stone-200/80">
+          <p class="font-extrabold text-stone-900 mb-1">🍫 طعم شکلاتی و تلخ متعادل</p>
+          <p class="text-stone-600 text-xs">پیشنهاد ما: اسپرسو یا آمریکانو با دانه برزیل سانتوس (رُست مدیوم-دارک).</p>
+        </div>
+        <div class="p-3.5 rounded-2xl bg-white border border-stone-200/80">
+          <p class="font-extrabold text-stone-900 mb-1">🌸 عطر گل و میوه‌های استوایی</p>
+          <p class="text-stone-600 text-xs">پیشنهاد ما: قهوه دمی V60 یا کمکس با دانه اتیوپی یرگاچف (رُست لایت).</p>
+        </div>
+        <div class="p-3.5 rounded-2xl bg-white border border-stone-200/80">
+          <p class="font-extrabold text-stone-900 mb-1">🥛 نوشیدنی نرم و خامه‌ای</p>
+          <p class="text-stone-600 text-xs">پیشنهاد ما: فلت وایت یا لاته کلاسیک با شیر تازه و فوم مخملی.</p>
+        </div>
+      </div>
+
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeBeansModal()" class="px-4 py-2.5 rounded-full border border-stone-300 text-xs font-bold text-stone-700 cursor-pointer">بستن</button>
+        <a href="reserve.html" class="px-5 py-2.5 rounded-full bg-stone-900 text-[#FAF8F5] text-xs font-bold">رزرو میز</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const menuItems = [
+      { name: 'اسپرسو دبل تک‌خاستگاه', category: 'اسپرسو بار', price: '۸۵,۰۰۰', desc: 'عصاره‌گیری دقیق از دانه ۱۰۰٪ عربیکا با کرمای مخملی' },
+      { name: 'فلت وایت', category: 'اسپرسو بار', price: '۱۲۰,۰۰۰', desc: 'دو شات اسپرسو همراه با شیر بخارداده و بافت ابریشمی' },
+      { name: 'لاته کارامل نمکی', category: 'اسپرسو بار', price: '۱۳۵,۰۰۰', desc: 'ترکیب اسپرسو، شیر تازه و سس کارامل دست‌ساز' },
+      { name: 'دمی V60 اتیوپی', category: 'دمی', price: '۱۴۵,۰۰۰', desc: 'عطر یاس و مرکبات، شفاف و سبک (مناسب علاقه‌مندان قهوه تخصصی)' },
+      { name: 'کمکس کلمبیا سوپریمو', category: 'دمی', price: '۱۵۰,۰۰۰', desc: 'طعم کارامل و سیب سرخ با بدنه متعادل' },
+      { name: 'کلد برو (دم‌آوری سرد ۱۲ ساعته)', category: 'سرد', price: '۱۳۰,۰۰۰', desc: 'تلخی بسیار کم، کافئین بالا و طراوت ماندگار' },
+      { name: 'آیس لاته وانیل', category: 'سرد', price: '۱۳۵,۰۰۰', desc: 'اسپرسو تازه روی یخ و شیر سرد با عصاره وانیل طبیعی' },
+      { name: 'کروسان کره‌ای کلاسیک', category: 'کیک و شیرینی', price: '۹۵,۰۰۰', desc: 'پخت تازه صبحگاهی با لایه‌های ترد و کره حیوانی' },
+      { name: 'چیزکیک سن‌سباستین', category: 'کیک و شیرینی', price: '۱۶۵,۰۰۰', desc: 'بافت نرم و خامه‌ای با رویه کاراملی، مناسب کنار قهوه تلخ' },
+      { name: 'کیک هویج و گردو', category: 'کیک و شیرینی', price: '۱۱۰,۰۰۰', desc: 'عطر دارچین تازه و گردوی برشته با کرم پنیری سبک' }
+    ];
+
+    function renderMenu(category = 'همه') {
+      const grid = document.getElementById('menuGrid');
+      const filtered = category === 'همه' ? menuItems : menuItems.filter(item => item.category === category);
+
+      grid.innerHTML = filtered.map(item => `
+        <div class="py-4 border-b border-stone-200/90 flex items-start justify-between gap-4">
+          <div>
+            <div class="flex items-center gap-2 mb-1">
+              <h3 class="font-extrabold text-stone-900 text-base">${item.name}</h3>
+              <span class="text-[10px] px-2 py-0.5 rounded-full bg-stone-200/70 text-stone-600 font-semibold">${item.category}</span>
+            </div>
+            <p class="text-xs text-stone-500 leading-relaxed">${item.desc}</p>
+          </div>
+          <div class="text-left shrink-0">
+            <span class="font-black text-stone-900 text-sm">${item.price}</span>
+            <span class="block text-[10px] text-stone-400">تومان</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function filterMenu(category, btnEl) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.className = 'filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-stone-600 border border-stone-200 hover:border-stone-400 transition cursor-pointer';
+      });
+      btnEl.className = 'filter-btn active px-4 py-2 rounded-full text-xs font-bold bg-stone-900 text-[#FAF8F5] transition cursor-pointer';
+      renderMenu(category);
+    }
+
+    const beansModal = document.getElementById('beansModal');
+    function openBeansModal() {
+      beansModal.classList.remove('hidden');
+      beansModal.classList.add('flex');
+    }
+    function closeBeansModal() {
+      beansModal.classList.add('hidden');
+      beansModal.classList.remove('flex');
+    }
+    window.addEventListener('click', (e) => {
+      if (e.target === beansModal) closeBeansModal();
+    });
+
+    renderMenu();
+  </script>
+</body>
+</html>
